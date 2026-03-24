@@ -10,6 +10,7 @@
                         <p class="mt-4 text-base-content/60">
                             This is your brand new Laravel application. Time to make it sing (or chirp)!
                         </p>
+                        <p> Now live on the internet! </p>
                     </div>
                 </div>
             </div>
